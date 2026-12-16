@@ -476,3 +476,6 @@ ozon.ru##:matches-path(/^\/product\//) [data-widget="paginator"]:has(> div > [da
 ozon.ru##:matches-path(/^\/product\//) [data-widget="tileGridDesktop"]
 ozon.ru##:matches-path(/^\/product\//) [data-widget="tileScrollDesktop"]
 ozon.ru##:matches-path(/^\/product\//) [data-widget="webCollections"]
+
+! Dec 16, 2026 https://www.realrocks.ru
+www.realrocks.ru###stickyPromo
